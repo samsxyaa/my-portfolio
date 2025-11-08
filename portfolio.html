@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Creative Portfolio - Kompilasi Karya</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <h1 class="logo">My **Creative Portfolio**</h1>
+        <nav>
+          <a href="portfolio.html" class="nav-link active">Karya</a>
+          <a href="#about" class="nav-link">Tentang Saya</a>
+          <a href="#contact" class="nav-link">Kontak</a>
+          <a href="index.html" class="nav-link btn-logout"
+            ><i class="fas fa-sign-out-alt"></i> Logout</a
+          >
+        </nav>
+        <button class="menu-toggle" aria-label="Toggle navigation">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero-section">
+        <h2>Jelajahi Karya **Inovatif** Saya</h2>
+        <p>Temukan solusi desain dan visual yang kreatif dan berdampak.</p>
+      </section>
+
+      <section class="category-filter-section">
+        <div class="filter-controls">
+          <button class="filter-btn active" data-category="all">Semua</button>
+          <button class="filter-btn" data-category="videography">
+            Videografi
+          </button>
+          <button class="filter-btn" data-category="design">
+            Desain Grafis
+          </button>
+          <button class="filter-btn" data-category="uiux">UI/UX</button>
+          <button class="filter-btn" data-category="branding">Branding</button>
+        </div>
+      </section>
+
+      <section class="portfolio-grid">
+        <div class="portfolio-item videography" data-project-id="vid001">
+          <div class="item-thumbnail">
+            <!DOCTYPE html>
+            <html lang="id">
+              <head>
+                <meta charset="UTF-8" />
+                <title>Video Iklan Tanpa Simpan File</title>
+              </head>
+              <body>
+                <h1>Video Iklan Produk Estetik</h1>
+
+                <iframe
+                  width="560"
+                  height="315"
+                  src="https://www.youtube.com/embed/7u2cRtL6sZo"
+                  title="Iklan Produk Makanan 30 detik"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen
+                >
+                </iframe>
+
+                <p>Video ini dimuat langsung dari YouTube.</p>
+              </body>
+            </html>
+            alt="Thumbnail Video Iklan" />
+            <div class="overlay"><i class="fas fa-play"></i></div>
+          </div>
+          <div class="item-info">
+            <h3 class="project-title">Video Iklan Produk Makanan</h3>
+            <p class="project-category">Videografi</p>
+          </div>
+        </div>
+
+        <div class="portfolio-item design branding" data-project-id="des002">
+          <div class="item-thumbnail">
+            <img
+              src="images/branding-kit-startup.jpeg.jpeg"
+              alt="Thumbnail Branding Kit"
+            />
+            <div class="overlay"><i class="fas fa-search"></i></div>
+          </div>
+          <div class="item-info">
+            <h3 class="project-title">Branding Kit Perusahaan Startup</h3>
+            <p class="project-category">Desain Grafis, Branding</p>
+          </div>
+        </div>
+
+        <div class="portfolio-item uiux" data-project-id="ui003">
+          <div class="item-thumbnail">
+            <img
+              src="images/mobile_tracking_mockup.jpg.jpg"
+              alt="Thumbnail Desain Aplikasi"
+            />
+            <div class="overlay"><i class="fas fa-mobile-alt"></i></div>
+          </div>
+          <div class="item-info">
+            <h3 class="project-title">Desain Aplikasi Mobile E-commerce</h3>
+            <p class="project-category">UI/UX</p>
+          </div>
+        </div>
+
+        <div class="portfolio-item videography" data-project-id="vid004">
+          <div class="item-thumbnail">
+            <img
+              src="images/motion graphic.jpg"
+              alt="Thumbnail Motion Graphic"
+            />
+            <div class="overlay"><i class="fas fa-film"></i></div>
+          </div>
+          <div class="item-info">
+            <h3 class="project-title">Motion Graphic Penjelasan Konsep</h3>
+            <p class="project-category">Videografi</p>
+          </div>
+        </div>
+
+        <div class="portfolio-item design" data-project-id="des005">
+          <div class="item-thumbnail">
+            <img
+              src="images/desain infografis.jpg"
+              alt="Thumbnail Infografis"
+            />
+            <div class="overlay"><i class="fas fa-chart-pie"></i></div>
+          </div>
+          <div class="item-info">
+            <h3 class="project-title">Desain Infografis Data Ilmiah</h3>
+            <p class="project-category">Desain Grafis</p>
+          </div>
+        </div>
+
+        <div class="portfolio-item branding" data-project-id="bra006">
+          <div class="item-thumbnail">
+            <img
+              src="images/What-is-Rebranding-1.png"
+              alt="Thumbnail Rebranding"
+            />
+            <div class="overlay"><i class="fas fa-sync-alt"></i></div>
+          </div>
+          <div class="item-info">
+            <h3 class="project-title">Proyek Rebranding Kafe Lokal</h3>
+            <p class="project-category">Branding, Desain Grafis</p>
+          </div>
+        </div>
+      </section>
+
+      <div id="project-detail-modal" class="modal">
+        <div class="modal-content">
+          <span class="close-btn">&times;</span>
+          <h2 id="detail-title"></h2>
+          <div id="detail-media-area">
+            <img
+              id="detail-image"
+              src=""
+              alt="Detail Proyek"
+              style="display: none"
+            />
+            <video
+              id="detail-video"
+              controls
+              style="
+                display: none;
+                width: 100%;
+                height: auto;
+                max-height: 400px;
+              "
+            ></video>
+          </div>
+          <p id="detail-description"></p>
+          <p class="detail-meta">
+            <strong>Kategori:</strong> <span id="detail-category"></span>
+          </p>
+          <p class="detail-meta">
+            <strong>Tools Digunakan:</strong> <span id="detail-tools"></span>
+          </p>
+          <a
+            href="#"
+            id="detail-link"
+            target="_blank"
+            class="btn-secondary"
+            style="display: none"
+            >Lihat Proyek Lengkap <i class="fas fa-external-link-alt"></i
+          ></a>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="container">
+        <p>
+          &copy; 2024 **Creative Portfolio** | Jurusan Komputer. Dibuat dengan
+          <i class="fas fa-heart"></i>
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
